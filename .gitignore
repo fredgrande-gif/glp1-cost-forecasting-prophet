@@ -4,7 +4,6 @@ venv/
 
 # Sensible / lokale Dateien (Datenschutz & Vertraulichkeit)
 *.xlsx
-Gutachten DBU.pdf
 
 # Python & Jupyter Cache
 __pycache__/

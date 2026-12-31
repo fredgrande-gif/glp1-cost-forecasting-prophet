@@ -16,7 +16,6 @@ Datenanalyse- und Machine-Learning-Projekt zur Untersuchung und Prognose der mon
 Optimierung ML/
 ├── README.md                                  # Projektübersicht & Setup-Anleitung
 ├── Bericht_Zeitreihenanalyse_CRISP-DM.docx    # Kompaktbericht nach CRISP-DM
-├── Gutachten DBU.pdf                          # Ursprüngliches Bewertungsgutachten
 └── Notebooks etc./
     ├── utils.py                               # Gekapselte Hilfsfunktionen (Daten, Checks, Metriken)
     ├── EDA.ipynb                              # Explorative Datenanalyse, Datenqualität & Ausreißer
@@ -46,7 +45,7 @@ pip install -r "Notebooks etc./requirements_clean.txt"
 jupyter lab
 ```
 
-> **Hinweis zu den Daten:** Die Rohdaten (`Dataset_GLP-1-RA.xlsx`) sowie das `Gutachten DBU.pdf` sind aus Datenschutz- bzw. Vertraulichkeitsgründen über `.gitignore` vom Repository ausgeschlossen. Zum lokalen Ausführen der Notebooks muss `Dataset_GLP-1-RA.xlsx` im Ordner `Notebooks etc.` abgelegt werden.
+> **Hinweis zu den Daten:** Die Rohdaten (`Dataset_GLP-1-RA.xlsx`) sind aus Datenschutz- bzw. Vertraulichkeitsgründen über `.gitignore` vom Repository ausgeschlossen. Zum lokalen Ausführen der Notebooks muss `Dataset_GLP-1-RA.xlsx` im Ordner `Notebooks etc.` abgelegt werden.
 
 ---
 
